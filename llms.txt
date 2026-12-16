@@ -142,6 +142,7 @@
 ## 실적 사례 상세(창원 1.35 MW·천안 558 kW 공장 지붕 태양광: 개요, 진행 순서, 설비 구성, 준공 사진, 영상, 배운 것)
 - [창원 공장 지붕 태양광 1.35 MW 준공 사례](https://ecokkorea.com/case/changwon-roof.html): 경남 창원 국가산업단지 A 제조공장 지붕에 모듈 2,108장, 인버터 14대로 1,349.12 kWp를 올리고 2026년 7월 상업운전을 시작했습니다. 지붕 보강, 인허가 관문, 공정 순서, 준공 사진과 타임랩스 영상.
 - [천안 공장 지붕 태양광 558 kW 준공 사례](https://ecokkorea.com/case/cheonan-roof.html): 충남 천안 A 공장 지붕 6개 동에 모듈 720 W 775장, 인버터 110 kW 5대로 558 kW를 올리고 한전 전력구입계약(PPA)으로 2026년 3월 상업운전을 시작했습니다. 슬레이트 지붕 보강, 대수선허가, 인허가 관문, 준공 사진과 영상.
+- [구청 청사 수변전 보호계전기 정정 사례](https://ecokkorea.com/case/seoul-office-relay.html): 서울 구청 청사 수변전 설비(22.9 kV 수전, 950 kVA)에서 저압 ACB가 출하값 그대로라 고압보다 늦게 동작하던 문제를 찾아 정정했습니다. 무엇이 문제였고 무엇을 바꿨는지 정리했습니다.
 
 ## English pages
 - [Home](https://ecokkorea.com/en/): site feasibility, permitting, EPC electrical design, supervision
